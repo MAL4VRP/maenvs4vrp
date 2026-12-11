@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.3.1] - Unreleased
+## [0.3.1] - 2026-12-11
 
 Maintenance release: bug fixes, documentation, tests and repository hygiene.
 The changes below can alter results obtained with 0.3; check them before
@@ -78,3 +78,5 @@ reproducing published experiments.
 - Notebooks use the current generator API (`instance_name`, `list_of_instances`).
 - New test suite with consistency checks (structure, docstrings, docs,
   observations, generators, validators) and a GitHub Actions workflow.
+- Publishing a GitHub release uploads the package to PyPI (`.github/workflows/publish.yml`,
+  PyPI trusted publishing).
