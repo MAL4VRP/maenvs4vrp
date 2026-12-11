@@ -66,7 +66,5 @@ Measured on a GTX 1080 with CVRPTW, batch 512, random feasible actions:
      - 0.41–0.44 s
      - 0.37–0.41 s
 
-The environment now takes about 30% of a training iteration; the remaining time is spent in the policy. The
-full study, with a comparison against RL4CO and the next possible optimizations, is in
-`docs/performance.md <https://github.com/MAEnvs4VRP/maenvs4vrp/blob/master/docs/performance.md>`_. Reproduce
-the step timings with ``python docs/tools/benchmark_step.py``.
+The environment now takes about 30% of a training iteration; the remaining time is spent in the policy.
+Reproduce the step timings with ``python docs/tools/benchmark_step.py``.

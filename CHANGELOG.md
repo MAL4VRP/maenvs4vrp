@@ -52,7 +52,7 @@ reproducing published experiments.
   by `torch.where`, `scatter_` and logical operations (`done`, active agents, rewards,
   agent selectors, depot of agent 0 in done rows, `visited_nodes`), and redundant
   `clone()` calls after `gather` are removed. Results are bitwise identical
-  (`tests/unit/test_golden_rollouts.py`). See `docs/performance.md`.
+  (`tests/unit/test_golden_rollouts.py`). See `docs/source/content/performance.rst`.
 - The training scripts no longer recompute the static node observations at every step.
 
 ### Fixed

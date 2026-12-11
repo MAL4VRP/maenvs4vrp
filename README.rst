@@ -21,7 +21,7 @@ What's NEW in v0.3.1
   GPU; the multi-task environments now run on CUDA.
 - Bug fixes, stricter solution validators and a new consistency test suite. Some results can differ from v0.3
   (PDPTW, SDVRPTW, DSVRPTW, HCVRP): see the `CHANGELOG <https://github.com/MAEnvs4VRP/maenvs4vrp/blob/master/CHANGELOG.md>`_
-  and the `performance study <https://github.com/MAEnvs4VRP/maenvs4vrp/blob/master/docs/performance.md>`_.
+  and `Training performance <https://maenvs4vrp.readthedocs.io/en/latest/content/performance.html>`_.
 
 What's NEW in v0.3!
 =====================
