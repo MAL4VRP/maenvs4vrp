@@ -21,7 +21,8 @@ def test_notebook_runs(path, monkeypatch):
     # the kernel is a separate process: make it import this repository
     monkeypatch.setenv("PYTHONPATH", os.pathsep.join([str(REPO_DIR), os.environ.get("PYTHONPATH", "")]))
     notebook = nbformat.read(path, as_version=4)
-    client = nbclient.NotebookClient(notebook, timeout=1200, allow_errors=True,
+    # use the interpreter running pytest, not the kernel name saved in the notebook metadata
+    client = nbclient.NotebookClient(notebook, timeout=1200, allow_errors=True, kernel_name="python3",
                                      resources={"metadata": {"path": str(NOTEBOOK_DIR)}})
     client.execute()
     errors = [(i, o["ename"], o["evalue"][:120]) for i, cell in enumerate(notebook.cells) if cell.cell_type == "code"
