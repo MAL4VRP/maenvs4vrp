@@ -1,5 +1,7 @@
 .. image:: https://raw.githubusercontent.com/MAEnvs4VRP/maenvs4vrp/master/docs/source/img/banner.png
    :alt: MAEnvs4VRP Logo
+   :width: 160px
+   :align: center
 
 MAEnvs4VRP is a library comprising multi-agent environments for simulating classic vehicle routing problems.
 
