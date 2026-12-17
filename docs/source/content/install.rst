@@ -29,5 +29,5 @@ Then clone and install locally:
 
 .. code:: shell
 
-    git clone https://github.com/MAEnvs4VRP/maenvs4vrp.git && cd maenvs4vrp
+    git clone https://github.com/MAL4VRP/maenvs4vrp.git && cd maenvs4vrp
     pip install -e .

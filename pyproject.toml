@@ -71,10 +71,10 @@ notebooks = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/MAEnvs4VRP/maenvs4vrp"
+Homepage = "https://github.com/MAL4VRP/maenvs4vrp"
 Documentation = "https://maenvs4vrp.readthedocs.io"
-Repository = "https://github.com/MAEnvs4VRP/maenvs4vrp"
-"Bug Tracker" = "https://github.com/MAEnvs4VRP/maenvs4vrp/issues"
+Repository = "https://github.com/MAL4VRP/maenvs4vrp"
+"Bug Tracker" = "https://github.com/MAL4VRP/maenvs4vrp/issues"
 "Paper" = "https://doi.org/10.1287/ijoc.2025.1211"
 "Preprint" = "https://arxiv.org/abs/2411.14411"
 

@@ -1,7 +1,7 @@
-.. image:: https://raw.githubusercontent.com/MAEnvs4VRP/maenvs4vrp/master/docs/source/img/readme_logo_light.png#gh-light-mode-only
+.. image:: https://raw.githubusercontent.com/MAL4VRP/maenvs4vrp/master/docs/source/img/readme_logo_light.png#gh-light-mode-only
    :alt: MAEnvs4VRP Logo
 
-.. image:: https://raw.githubusercontent.com/MAEnvs4VRP/maenvs4vrp/master/docs/source/img/readme_logo_dark.png#gh-dark-mode-only
+.. image:: https://raw.githubusercontent.com/MAL4VRP/maenvs4vrp/master/docs/source/img/readme_logo_dark.png#gh-dark-mode-only
    :alt: MAEnvs4VRP Logo
 
 MAEnvs4VRP is a library comprising multi-agent environments for simulating classic vehicle routing problems.
@@ -10,7 +10,7 @@ MAEnvs4VRP is a library comprising multi-agent environments for simulating class
 
 .. image:: https://colab.research.google.com/assets/colab-badge.svg
     :alt: Google Colab Badge
-    :target: https://colab.research.google.com/github/MAEnvs4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/1.0.0_quickstart_cvrptw.ipynb
+    :target: https://colab.research.google.com/github/MAL4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/1.0.0_quickstart_cvrptw.ipynb
 
 What's NEW in v0.3.1
 =====================
@@ -23,7 +23,7 @@ What's NEW in v0.3.1
 - ``reset(device=None)`` keeps the environment device, so an environment built with ``device="cuda"`` stays on the
   GPU; the multi-task environments now run on CUDA.
 - Bug fixes, stricter solution validators and a new consistency test suite. Some results can differ from v0.3
-  (PDPTW, SDVRPTW, DSVRPTW, HCVRP): see the `CHANGELOG <https://github.com/MAEnvs4VRP/maenvs4vrp/blob/master/CHANGELOG.md>`_
+  (PDPTW, SDVRPTW, DSVRPTW, HCVRP): see the `CHANGELOG <https://github.com/MAL4VRP/maenvs4vrp/blob/master/CHANGELOG.md>`_
   and `Training performance <https://maenvs4vrp.readthedocs.io/en/latest/content/performance.html>`_.
 
 What's NEW in v0.3!
@@ -49,55 +49,55 @@ Environments
      - Source
      - Docs
    * - CVRP (Capacitated Vehicle Routing Problem)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/cvrp>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/cvrp>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/cvrp/cvrp.html>`__
    * - CVRPSTW (Capacitated Vehicle Routing Problem with Soft Time Windows)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/cvrpstw>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/cvrpstw>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/cvrpstw/cvrpstw.html>`__
    * - CVRPTW (Capacitated Vehicle Routing Problem with Time Windows)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/cvrptw>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/cvrptw>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/cvrptw/cvrptw.html>`__
    * - DSVRPTW (Dynamic Stochastic Vehicle Routing Problem with Time Windows)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/dsvrptw>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/dsvrptw>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/dsvrptw/dsvrptw.html>`__
    * - DVRPTW (Dynamic Vehicle Routing Problem with Time Windows)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/dvrptw>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/dvrptw>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/dvrptw/dvrptw.html>`__
    * - GMTDVRP (General Multi-Tasking Depot Vehicle Routing Problems)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/gmtdvrp>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/gmtdvrp>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/gmtdvrp/gmtdvrp.html>`__
    * - GMTVRP (General Multi-Tasking Vehicle Routing Problems)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/gmtvrp>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/gmtvrp>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/gmtvrp/gmtvrp.html>`__
    * - HCVRP (Heterogeneous Capacitated Vehicle Routing Problem)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/hcvrp>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/hcvrp>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/hcvrp/hcvrp.html>`__
    * - MDVRPTW (Multi-Depot Vehicle Routing Problem with Time Windows)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/mdvrptw>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/mdvrptw>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/mdvrptw/mdvrptw.html>`__
    * - MTDVRP (Multi-Tasking Depot Vehicle Routing Problems)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/mtdvrp>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/mtdvrp>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/mtdvrp/mtdvrp.html>`__
    * - MTVRP (Multi-Tasking Vehicle Routing Problems)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/mtvrp>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/mtvrp>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/mtvrp/mtvrp.html>`__
    * - PCVRP (Prize Collecting Vehicle Routing Problem)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/pcvrp>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/pcvrp>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/pcvrp/pcvrp.html>`__
    * - PCVRPTW (Prize Collecting Vehicle Routing Problem with Time Windows)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/pcvrptw>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/pcvrptw>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/pcvrptw/pcvrptw.html>`__
    * - PDPTW (Pickup and Delivery Problem with Time Windows)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/pdptw>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/pdptw>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/pdptw/pdptw.html>`__
    * - SDVRPTW (Split Delivery Vehicle Routing Problem with Time Windows)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/sdvrptw>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/sdvrptw>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/sdvrptw/sdvrptw.html>`__
    * - TOP (Team Orienteering Problem)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/top>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/top>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/top/top.html>`__
    * - TOPTW (Team Orienteering Problem with Time Windows)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/toptw>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/environments/toptw>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/environments/toptw/toptw.html>`__
 
 Parallel Environments
@@ -113,19 +113,19 @@ Vectorized (batched) environments that process multiple problem instances simult
      - Source
      - Docs
    * - CVRP (Capacitated Vehicle Routing Problem)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/parallel_environments/cvrp>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/parallel_environments/cvrp>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/parallel_environments/cvrp/cvrp.html>`__
    * - PCVRP (Prize Collecting Vehicle Routing Problem)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/parallel_environments/pcvrp>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/parallel_environments/pcvrp>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/parallel_environments/pcvrp/pcvrp.html>`__
    * - PCVRPTW (Prize Collecting Vehicle Routing Problem with Time Windows)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/parallel_environments/pcvrptw>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/parallel_environments/pcvrptw>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/parallel_environments/pcvrptw/pcvrptw.html>`__
    * - TOP (Team Orienteering Problem)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/parallel_environments/top>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/parallel_environments/top>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/parallel_environments/top/top.html>`__
    * - TOPTW (Team Orienteering Problem with Time Windows)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/parallel_environments/toptw>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/parallel_environments/toptw>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/parallel_environments/toptw/toptw.html>`__
 
 Neuro Solvers
@@ -141,10 +141,10 @@ Built-in neural network baselines ready to train on any parallel environment.
      - Source
      - Docs
    * - Attention Model (REINFORCE / PPO / GRPO)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/neuro_solvers/attention_model>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/neuro_solvers/attention_model>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/neuro_solvers/attention_model/attention_model.html>`__
    * - 2D-Ptr (REINFORCE)
-     - `Code <https://github.com/MAEnvs4VRP/maenvs4vrp/tree/master/maenvs4vrp/neuro_solvers/two_d_ptr>`__
+     - `Code <https://github.com/MAL4VRP/maenvs4vrp/tree/master/maenvs4vrp/neuro_solvers/two_d_ptr>`__
      - `Docs <https://maenvs4vrp.readthedocs.io/en/latest/neuro_solvers/two_d_ptr/two_d_ptr.html>`__
 
 Install
@@ -188,7 +188,7 @@ Clone the repository and install with ``uv``:
 
 .. code:: shell
 
-    git clone https://github.com/MAEnvs4VRP/maenvs4vrp.git && cd maenvs4vrp
+    git clone https://github.com/MAL4VRP/maenvs4vrp.git && cd maenvs4vrp
     uv sync
 
 ``uv sync`` automatically:
@@ -250,19 +250,19 @@ We've prepared five hands-on notebooks that walk you through the library's diffe
 
 .. |colab-quickstart| image:: https://colab.research.google.com/assets/colab-badge.svg
    :alt: Google Colab Badge
-   :target: https://colab.research.google.com/github/MAEnvs4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/1.0.0_quickstart_cvrptw.ipynb
+   :target: https://colab.research.google.com/github/MAL4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/1.0.0_quickstart_cvrptw.ipynb
 .. |colab-challenges| image:: https://colab.research.google.com/assets/colab-badge.svg
    :alt: Google Colab Badge
-   :target: https://colab.research.google.com/github/MAEnvs4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/2.0.0_maenvs4vrp_exploration_and_challenges.ipynb
+   :target: https://colab.research.google.com/github/MAL4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/2.0.0_maenvs4vrp_exploration_and_challenges.ipynb
 .. |colab-multitask| image:: https://colab.research.google.com/assets/colab-badge.svg
    :alt: Google Colab Badge
-   :target: https://colab.research.google.com/github/MAEnvs4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/3.0.0_multitask_environments.ipynb
+   :target: https://colab.research.google.com/github/MAL4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/3.0.0_multitask_environments.ipynb
 .. |colab-stochastic| image:: https://colab.research.google.com/assets/colab-badge.svg
    :alt: Google Colab Badge
-   :target: https://colab.research.google.com/github/MAEnvs4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/4.0.0_maenvs4vrp_stochastic_environments.ipynb
+   :target: https://colab.research.google.com/github/MAL4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/4.0.0_maenvs4vrp_stochastic_environments.ipynb
 .. |colab-PyVRP| image:: https://colab.research.google.com/assets/colab-badge.svg
    :alt: Google Colab Badge
-   :target: https://colab.research.google.com/github/MAEnvs4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/5.0.0_PyVRP_cvrptw_solver.ipynb
+   :target: https://colab.research.google.com/github/MAL4VRP/maenvs4vrp/blob/master/maenvs4vrp/learning_notebooks/5.0.0_PyVRP_cvrptw_solver.ipynb
 
 Training
 =============
@@ -382,7 +382,7 @@ To credit the library in your publications, use this citation:
       journal={INFORMS Journal on Computing},
       doi={10.1287/ijoc.2025.1211},
       url={https://pubsonline.informs.org/doi/10.1287/ijoc.2025.1211},
-      note={\url{https://github.com/MAEnvs4VRP/maenvs4vrp}}
+      note={\url{https://github.com/MAL4VRP/maenvs4vrp}}
     }
 
 Contributing
@@ -390,7 +390,7 @@ Contributing
 We welcome contributions to **MAEnvs4VRP**!
 If you'd like to use this library in your academic research/industry projects, or if you have suggestions, feature requests, or any feedback, we'd be happy to hear from you.
 
-Feel free to `open an issue <https://github.com/MAEnvs4VRP/maenvs4vrp/issues>`_ or submit a `pull request <https://github.com/MAEnvs4VRP/maenvs4vrp/pulls>`_. If you would like to contribute, please follow the project conventions described in `AGENTS.md <https://github.com/MAEnvs4VRP/maenvs4vrp/blob/master/AGENTS.md>`_. We welcome and look forward to all contributions to MAEnvs4vrp
+Feel free to `open an issue <https://github.com/MAL4VRP/maenvs4vrp/issues>`_ or submit a `pull request <https://github.com/MAL4VRP/maenvs4vrp/pulls>`_. If you would like to contribute, please follow the project conventions described in `AGENTS.md <https://github.com/MAL4VRP/maenvs4vrp/blob/master/AGENTS.md>`_. We welcome and look forward to all contributions to MAEnvs4vrp
 
 
 Acknowledgements
